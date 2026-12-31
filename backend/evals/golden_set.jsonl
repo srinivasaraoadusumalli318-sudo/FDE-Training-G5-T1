@@ -1,0 +1,1 @@
+{"id": "G-001", "category": "typical", "break": {"break_id": "B-0001", "trade_id": "T-1001", "counterparty_id": "CP-001", "description": "Counterparty SSI custodian BIC does not match our standing instructions."}, "expected": {"break_type": "ssi_mismatch", "tools": ["get_trade", "get_ssi"], "sop": "sop-ssi-mismatch.md", "approval_required": true}}

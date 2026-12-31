@@ -1,0 +1,3 @@
+{"break_id": "B-0001", "trade_id": "T-1001", "counterparty_id": "CP-001", "description": "Counterparty SSI custodian BIC does not match our standing instructions."}
+{"break_id": "B-0002", "trade_id": "T-1002", "counterparty_id": "CP-002", "description": "Confirmation quantity 450 vs booked 500."}
+{"break_id": "B-0003", "trade_id": "T-1003", "counterparty_id": "CP-003", "description": "Counterparty has not affirmed the trade."}

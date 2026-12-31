@@ -1,0 +1,4 @@
+counterparty_id,name,custodian_bic,account,currency,last_updated
+CP-001,Alpha Capital (synthetic),ALPHUS33XXX,SSI-XXXX-1111,USD,2026-11-01
+CP-002,Beta Markets (synthetic),BETAGB2LXXX,SSI-XXXX-2222,USD,2026-10-15
+CP-003,Gamma Partners (synthetic),GAMMDEFFXXX,SSI-XXXX-3333,GBP,2026-12-01

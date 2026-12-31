@@ -1,0 +1,27 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #1b2a41;
+  background: #f6f7f9;
+  line-height: 1.45;
+}
+body { margin: 0; }
+main { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+header h1 { margin: 0; }
+.subtitle { margin-top: 0.25rem; color: #5a6475; }
+.layout { display: grid; grid-template-columns: 340px 1fr; gap: 1.5rem; }
+.break-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.break-list button {
+  width: 100%; text-align: left; padding: 0.6rem 0.75rem; border: 1px solid #d5dae1;
+  border-radius: 6px; background: #fff; cursor: pointer;
+}
+.break-list button[aria-pressed='true'] { border-color: #1f4e8c; box-shadow: 0 0 0 1px #1f4e8c; }
+.break-list .desc { display: block; color: #5a6475; font-size: 0.85rem; }
+.panel { background: #fff; border: 1px solid #d5dae1; border-radius: 8px; padding: 1rem; }
+.panel label { display: block; margin-top: 0.75rem; font-weight: 600; }
+.panel textarea, .panel input { width: 100%; box-sizing: border-box; margin-top: 0.25rem; font: inherit; }
+.actions { display: flex; gap: 0.5rem; margin-top: 1rem; }
+button { font: inherit; padding: 0.45rem 0.9rem; border-radius: 6px; border: 1px solid #1f4e8c; background: #1f4e8c; color: #fff; cursor: pointer; }
+.break-list button { color: inherit; }
+button.danger { background: #fff; color: #a4262c; border-color: #a4262c; }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+.warn, [role='alert'] { color: #a4262c; }
