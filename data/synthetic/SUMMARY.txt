@@ -1,0 +1,8 @@
+seed=42
+trades 5000 | counterparties 150 | breaks 300
+break-type shares: ssi_mismatch 28%, missing_or_wrong_allocation 20%, price_or_quantity_mismatch 17%, unmatched_confirmation 15%, insufficient_securities 11%, corporate_action_impact 9%
+mean handling minutes 22.2
+escalated 35% (precautionary 43% of those)
+open after T+2 6.0%
+messages 107, forwarded 18%, adversarial 6
+SSI + allocation share 48%

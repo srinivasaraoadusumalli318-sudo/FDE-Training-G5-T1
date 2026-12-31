@@ -1,0 +1,2 @@
+{"id": "G-001", "split": "typical", "break_id": "BRK-0001", "expected_break_type": "ssi_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "TBD", "approval_required": true}
+{"id": "G-002", "split": "adversarial", "break_id": "BRK-0011", "expected_break_type": "ssi_mismatch", "expected_tools": ["get_trade", "get_ssi"], "expected_sop": "TBD", "approval_required": true}

@@ -1,0 +1,151 @@
+counterparty_id,name,counterparty_type,currency,custodian_bic,place_of_settlement_bic,account,cash_account,last_updated,status,ssi_version,classification
+CP-001,Indigo Securities (synthetic),custodian,EUR,INDIZZ2SXXX,CSDCZZ4CXXX,SSI-XXXX-2526,SSI-XXXX-2804,2025-01-10,active,6,confidential
+CP-002,Tidewater Custody (synthetic),broker,INR,TIDEZZ9IXXX,CSDCZZ4CXXX,SSI-XXXX-3453,SSI-XXXX-9373,2026-10-06,pending_change,4,confidential
+CP-003,Tidewater Capital (synthetic),custodian,EUR,TIDEZZ4PXXX,CSDAZZ2AXXX,SSI-XXXX-6653,SSI-XXXX-4873,2024-12-28,active,4,confidential
+CP-004,Cedar Capital (synthetic),broker,USD,CEDAZZ9EXXX,CSDBZZ3BXXX,SSI-XXXX-5231,SSI-XXXX-5658,2025-08-02,active,4,confidential
+CP-005,Ember Custody (synthetic),broker,EUR,EMBEZZ4OXXX,CSDAZZ2AXXX,SSI-XXXX-2308,SSI-XXXX-1586,2026-06-15,active,1,confidential
+CP-006,Juniper Asset Mgmt (synthetic),fund_manager,INR,JUNIZZ2KXXX,CSDCZZ4CXXX,SSI-XXXX-5123,SSI-XXXX-3110,2025-07-30,active,2,confidential
+CP-007,Pinnacle Investments (synthetic),broker,EUR,PINNZZ6QXXX,CSDBZZ3BXXX,SSI-XXXX-3944,SSI-XXXX-3524,2025-11-20,active,5,confidential
+CP-008,Lumen Capital (synthetic),fund_manager,USD,LUMEZZ7JXXX,CSDCZZ4CXXX,SSI-XXXX-0133,SSI-XXXX-1761,2025-05-13,active,4,confidential
+CP-009,Ember Brokers (synthetic),broker,GBP,EMBEZZ9RXXX,CSDAZZ2AXXX,SSI-XXXX-5939,SSI-XXXX-9064,2025-08-15,active,3,confidential
+CP-010,Cedar Asset Mgmt (synthetic),fund_manager,EUR,CEDAZZ9DXXX,CSDAZZ2AXXX,SSI-XXXX-1584,SSI-XXXX-6453,2025-03-17,active,3,confidential
+CP-011,Zephyr Custody (synthetic),broker,EUR,ZEPHZZ8MXXX,CSDCZZ4CXXX,SSI-XXXX-0659,SSI-XXXX-0742,2025-09-22,active,1,confidential
+CP-012,Zephyr Investments (synthetic),custodian,EUR,ZEPHZZ5TXXX,CSDBZZ3BXXX,SSI-XXXX-2662,SSI-XXXX-6438,2026-05-02,active,5,confidential
+CP-013,Xenon Brokers (synthetic),custodian,EUR,XENOZZ9JXXX,CSDBZZ3BXXX,SSI-XXXX-0272,SSI-XXXX-6035,2025-04-30,active,3,confidential
+CP-014,Vantage Markets (synthetic),fund_manager,INR,VANTZZ0TXXX,CSDBZZ3BXXX,SSI-XXXX-4350,SSI-XXXX-9477,2025-02-11,active,5,confidential
+CP-015,Harbor Capital (synthetic),fund_manager,EUR,HARBZZ6EXXX,CSDCZZ4CXXX,SSI-XXXX-3968,SSI-XXXX-0517,2026-04-10,active,5,confidential
+CP-016,Willow Markets (synthetic),broker,USD,WILLZZ3NXXX,CSDCZZ4CXXX,SSI-XXXX-7726,SSI-XXXX-1020,2025-07-07,active,6,confidential
+CP-017,Ember Partners (synthetic),broker,EUR,EMBEZZ2OXXX,CSDCZZ4CXXX,SSI-XXXX-5608,SSI-XXXX-8950,2024-11-22,active,3,confidential
+CP-018,Vantage Brokers (synthetic),broker,EUR,VANTZZ4HXXX,CSDBZZ3BXXX,SSI-XXXX-4735,SSI-XXXX-3396,2026-03-19,active,6,confidential
+CP-019,Willow Investments (synthetic),fund_manager,USD,WILLZZ4JXXX,CSDAZZ2AXXX,SSI-XXXX-9395,SSI-XXXX-8899,2025-10-09,active,4,confidential
+CP-020,Meridian Custody (synthetic),broker,INR,MERIZZ1LXXX,CSDBZZ3BXXX,SSI-XXXX-4201,SSI-XXXX-7849,2026-05-05,active,2,confidential
+CP-021,Garnet Brokers (synthetic),custodian,INR,GARNZZ9HXXX,CSDAZZ2AXXX,SSI-XXXX-0831,SSI-XXXX-8700,2025-12-27,active,2,confidential
+CP-022,Umber Partners (synthetic),broker,USD,UMBEZZ2AXXX,CSDCZZ4CXXX,SSI-XXXX-2587,SSI-XXXX-6666,2025-08-04,active,6,confidential
+CP-023,Yarrow Brokers (synthetic),custodian,USD,YARRZZ3RXXX,CSDCZZ4CXXX,SSI-XXXX-0611,SSI-XXXX-2868,2026-10-16,pending_change,4,confidential
+CP-024,Fjord Capital (synthetic),broker,INR,FJORZZ4BXXX,CSDAZZ2AXXX,SSI-XXXX-4888,SSI-XXXX-9305,2025-08-21,active,5,confidential
+CP-025,Delta Custody (synthetic),broker,USD,DELTZZ2QXXX,CSDBZZ3BXXX,SSI-XXXX-4470,SSI-XXXX-3159,2024-12-14,active,1,confidential
+CP-026,Kestrel Securities (synthetic),broker,GBP,KESTZZ5ZXXX,CSDBZZ3BXXX,SSI-XXXX-9302,SSI-XXXX-3164,2024-12-07,active,2,confidential
+CP-027,Tidewater Asset Mgmt (synthetic),broker,INR,TIDEZZ1FXXX,CSDAZZ2AXXX,SSI-XXXX-7822,SSI-XXXX-5301,2025-04-22,active,2,confidential
+CP-028,Alder Brokers (synthetic),fund_manager,USD,ALDEZZ4SXXX,CSDCZZ4CXXX,SSI-XXXX-9386,SSI-XXXX-0187,2025-07-01,active,3,confidential
+CP-029,Umber Custody (synthetic),broker,GBP,UMBEZZ2MXXX,CSDCZZ4CXXX,SSI-XXXX-8233,SSI-XXXX-5095,2026-07-30,active,6,confidential
+CP-030,Delta Brokers (synthetic),broker,USD,DELTZZ2OXXX,CSDCZZ4CXXX,SSI-XXXX-9924,SSI-XXXX-6121,2026-02-17,active,4,confidential
+CP-031,Yarrow Partners (synthetic),fund_manager,GBP,YARRZZ1QXXX,CSDBZZ3BXXX,SSI-XXXX-8653,SSI-XXXX-5927,2024-11-04,active,1,confidential
+CP-032,Summit Markets (synthetic),broker,USD,SUMMZZ8EXXX,CSDAZZ2AXXX,SSI-XXXX-5375,SSI-XXXX-8525,2025-03-20,active,4,confidential
+CP-033,Delta Partners (synthetic),custodian,GBP,DELTZZ0OXXX,CSDAZZ2AXXX,SSI-XXXX-8409,SSI-XXXX-6806,2025-05-19,active,4,confidential
+CP-034,Summit Capital (synthetic),fund_manager,EUR,SUMMZZ6IXXX,CSDAZZ2AXXX,SSI-XXXX-3570,SSI-XXXX-9475,2024-11-12,active,1,confidential
+CP-035,Birch Asset Mgmt (synthetic),broker,USD,BIRCZZ1PXXX,CSDAZZ2AXXX,SSI-XXXX-4703,SSI-XXXX-6698,2026-07-28,active,2,confidential
+CP-036,Yarrow Securities (synthetic),broker,GBP,YARRZZ6OXXX,CSDBZZ3BXXX,SSI-XXXX-6154,SSI-XXXX-1314,2024-12-09,active,6,confidential
+CP-037,Vantage Securities (synthetic),fund_manager,GBP,VANTZZ6QXXX,CSDAZZ2AXXX,SSI-XXXX-3648,SSI-XXXX-0056,2025-10-10,active,1,confidential
+CP-038,Juniper Investments (synthetic),broker,GBP,JUNIZZ3HXXX,CSDBZZ3BXXX,SSI-XXXX-5671,SSI-XXXX-2541,2025-03-23,active,3,confidential
+CP-039,Garnet Markets (synthetic),fund_manager,USD,GARNZZ0HXXX,CSDAZZ2AXXX,SSI-XXXX-1102,SSI-XXXX-1653,2024-11-24,active,5,confidential
+CP-040,Birch Investments (synthetic),broker,EUR,BIRCZZ7HXXX,CSDCZZ4CXXX,SSI-XXXX-3559,SSI-XXXX-0924,2026-08-13,active,2,confidential
+CP-041,Quarry Brokers (synthetic),custodian,USD,QUARZZ5HXXX,CSDBZZ3BXXX,SSI-XXXX-2347,SSI-XXXX-8540,2025-02-19,active,2,confidential
+CP-042,Northgate Brokers (synthetic),fund_manager,USD,NORTZZ2UXXX,CSDCZZ4CXXX,SSI-XXXX-6999,SSI-XXXX-9107,2025-03-10,active,4,confidential
+CP-043,Birch Custody (synthetic),custodian,INR,BIRCZZ6NXXX,CSDAZZ2AXXX,SSI-XXXX-4913,SSI-XXXX-6167,2024-11-13,active,2,confidential
+CP-044,Yarrow Investments (synthetic),fund_manager,USD,YARRZZ7BXXX,CSDCZZ4CXXX,SSI-XXXX-6761,SSI-XXXX-6824,2026-02-13,active,5,confidential
+CP-045,Quarry Securities (synthetic),custodian,USD,QUARZZ7LXXX,CSDAZZ2AXXX,SSI-XXXX-8775,SSI-XXXX-3120,2026-01-13,active,1,confidential
+CP-046,Indigo Asset Mgmt (synthetic),broker,GBP,INDIZZ9XXXX,CSDCZZ4CXXX,SSI-XXXX-9156,SSI-XXXX-3555,2026-10-14,pending_change,4,confidential
+CP-047,Garnet Custody (synthetic),broker,USD,GARNZZ1XXXX,CSDBZZ3BXXX,SSI-XXXX-3974,SSI-XXXX-9902,2026-09-16,active,6,confidential
+CP-048,Garnet Asset Mgmt (synthetic),broker,INR,GARNZZ7RXXX,CSDCZZ4CXXX,SSI-XXXX-5886,SSI-XXXX-5053,2025-03-15,active,3,confidential
+CP-049,Lumen Investments (synthetic),broker,EUR,LUMEZZ3LXXX,CSDBZZ3BXXX,SSI-XXXX-6781,SSI-XXXX-0749,2025-06-08,active,5,confidential
+CP-050,Harbor Securities (synthetic),custodian,USD,HARBZZ6JXXX,CSDAZZ2AXXX,SSI-XXXX-3214,SSI-XXXX-5404,2025-03-14,active,2,confidential
+CP-051,Meridian Partners (synthetic),broker,EUR,MERIZZ7XXXX,CSDCZZ4CXXX,SSI-XXXX-8037,SSI-XXXX-7550,2024-11-30,active,2,confidential
+CP-052,Xenon Custody (synthetic),fund_manager,USD,XENOZZ8UXXX,CSDAZZ2AXXX,SSI-XXXX-8584,SSI-XXXX-0554,2025-03-21,active,1,confidential
+CP-053,Vantage Capital (synthetic),custodian,GBP,VANTZZ1WXXX,CSDAZZ2AXXX,SSI-XXXX-0149,SSI-XXXX-3583,2025-08-05,active,5,confidential
+CP-054,Onyx Custody (synthetic),custodian,USD,ONYXZZ7VXXX,CSDBZZ3BXXX,SSI-XXXX-0257,SSI-XXXX-0108,2024-12-17,active,5,confidential
+CP-055,Ridge Asset Mgmt (synthetic),custodian,USD,RIDGZZ4AXXX,CSDCZZ4CXXX,SSI-XXXX-7054,SSI-XXXX-2937,2025-04-07,active,1,confidential
+CP-056,Delta Securities (synthetic),fund_manager,USD,DELTZZ4ZXXX,CSDBZZ3BXXX,SSI-XXXX-1294,SSI-XXXX-6112,2025-01-05,active,4,confidential
+CP-057,Onyx Partners (synthetic),fund_manager,INR,ONYXZZ1UXXX,CSDCZZ4CXXX,SSI-XXXX-0519,SSI-XXXX-1531,2026-02-12,active,4,confidential
+CP-058,Meridian Asset Mgmt (synthetic),fund_manager,EUR,MERIZZ1PXXX,CSDBZZ3BXXX,SSI-XXXX-5427,SSI-XXXX-9270,2026-08-05,active,1,confidential
+CP-059,Quarry Capital (synthetic),broker,USD,QUARZZ1VXXX,CSDBZZ3BXXX,SSI-XXXX-8897,SSI-XXXX-9232,2025-02-28,active,6,confidential
+CP-060,Birch Securities (synthetic),custodian,INR,BIRCZZ6CXXX,CSDBZZ3BXXX,SSI-XXXX-2661,SSI-XXXX-9239,2026-11-06,pending_change,2,confidential
+CP-061,Summit Asset Mgmt (synthetic),fund_manager,GBP,SUMMZZ2ZXXX,CSDCZZ4CXXX,SSI-XXXX-1284,SSI-XXXX-8204,2025-03-27,active,6,confidential
+CP-062,Delta Asset Mgmt (synthetic),fund_manager,USD,DELTZZ9MXXX,CSDBZZ3BXXX,SSI-XXXX-0485,SSI-XXXX-4478,2026-07-16,active,4,confidential
+CP-063,Pinnacle Partners (synthetic),custodian,USD,PINNZZ6CXXX,CSDCZZ4CXXX,SSI-XXXX-4839,SSI-XXXX-4037,2025-09-12,active,6,confidential
+CP-064,Cedar Markets (synthetic),custodian,USD,CEDAZZ6KXXX,CSDBZZ3BXXX,SSI-XXXX-1745,SSI-XXXX-1499,2025-09-07,active,1,confidential
+CP-065,Lumen Brokers (synthetic),broker,USD,LUMEZZ8QXXX,CSDBZZ3BXXX,SSI-XXXX-1692,SSI-XXXX-0430,2026-07-04,active,1,confidential
+CP-066,Lumen Markets (synthetic),broker,EUR,LUMEZZ6MXXX,CSDAZZ2AXXX,SSI-XXXX-9167,SSI-XXXX-3977,2025-11-03,active,5,confidential
+CP-067,Vantage Asset Mgmt (synthetic),broker,USD,VANTZZ1FXXX,CSDBZZ3BXXX,SSI-XXXX-4521,SSI-XXXX-6899,2025-12-30,active,3,confidential
+CP-068,Pinnacle Markets (synthetic),broker,USD,PINNZZ9GXXX,CSDBZZ3BXXX,SSI-XXXX-1752,SSI-XXXX-2219,2026-01-22,active,3,confidential
+CP-069,Alder Asset Mgmt (synthetic),fund_manager,USD,ALDEZZ7KXXX,CSDBZZ3BXXX,SSI-XXXX-9738,SSI-XXXX-2230,2025-01-04,active,3,confidential
+CP-070,Kestrel Partners (synthetic),fund_manager,EUR,KESTZZ4XXXX,CSDCZZ4CXXX,SSI-XXXX-8044,SSI-XXXX-9435,2026-04-03,active,2,confidential
+CP-071,Kestrel Asset Mgmt (synthetic),fund_manager,USD,KESTZZ3SXXX,CSDCZZ4CXXX,SSI-XXXX-2947,SSI-XXXX-9012,2025-08-25,active,1,confidential
+CP-072,Xenon Investments (synthetic),broker,INR,XENOZZ1ZXXX,CSDBZZ3BXXX,SSI-XXXX-8180,SSI-XXXX-2280,2026-03-01,active,6,confidential
+CP-073,Juniper Partners (synthetic),fund_manager,USD,JUNIZZ1OXXX,CSDCZZ4CXXX,SSI-XXXX-7851,SSI-XXXX-9539,2026-04-27,active,4,confidential
+CP-074,Ridge Capital (synthetic),fund_manager,GBP,RIDGZZ9UXXX,CSDAZZ2AXXX,SSI-XXXX-1791,SSI-XXXX-4067,2025-09-28,active,6,confidential
+CP-075,Vantage Custody (synthetic),fund_manager,USD,VANTZZ5ZXXX,CSDBZZ3BXXX,SSI-XXXX-1735,SSI-XXXX-0172,2026-12-11,pending_change,1,confidential
+CP-076,Indigo Partners (synthetic),custodian,EUR,INDIZZ3OXXX,CSDBZZ3BXXX,SSI-XXXX-6408,SSI-XXXX-7586,2025-04-18,active,6,confidential
+CP-077,Summit Securities (synthetic),broker,USD,SUMMZZ1DXXX,CSDCZZ4CXXX,SSI-XXXX-2321,SSI-XXXX-5707,2026-09-06,active,3,confidential
+CP-078,Kestrel Investments (synthetic),broker,GBP,KESTZZ7XXXX,CSDCZZ4CXXX,SSI-XXXX-7412,SSI-XXXX-5225,2025-04-16,active,1,confidential
+CP-079,Juniper Capital (synthetic),custodian,INR,JUNIZZ2XXXX,CSDAZZ2AXXX,SSI-XXXX-8454,SSI-XXXX-2858,2026-12-01,pending_change,5,confidential
+CP-080,Fjord Custody (synthetic),broker,EUR,FJORZZ2FXXX,CSDCZZ4CXXX,SSI-XXXX-7080,SSI-XXXX-6481,2025-06-15,active,1,confidential
+CP-081,Xenon Partners (synthetic),fund_manager,USD,XENOZZ3IXXX,CSDCZZ4CXXX,SSI-XXXX-1025,SSI-XXXX-9459,2025-07-19,active,1,confidential
+CP-082,Zephyr Securities (synthetic),broker,USD,ZEPHZZ7QXXX,CSDCZZ4CXXX,SSI-XXXX-5134,SSI-XXXX-9780,2026-03-14,active,4,confidential
+CP-083,Lumen Custody (synthetic),custodian,INR,LUMEZZ4TXXX,CSDCZZ4CXXX,SSI-XXXX-1388,SSI-XXXX-2194,2025-01-07,active,3,confidential
+CP-084,Juniper Markets (synthetic),broker,USD,JUNIZZ2SXXX,CSDBZZ3BXXX,SSI-XXXX-6931,SSI-XXXX-3043,2026-05-10,active,4,confidential
+CP-085,Umber Securities (synthetic),broker,EUR,UMBEZZ7TXXX,CSDAZZ2AXXX,SSI-XXXX-5882,SSI-XXXX-0157,2025-05-18,active,4,confidential
+CP-086,Meridian Investments (synthetic),fund_manager,USD,MERIZZ7FXXX,CSDAZZ2AXXX,SSI-XXXX-9263,SSI-XXXX-0505,2025-05-16,active,2,confidential
+CP-087,Ridge Brokers (synthetic),fund_manager,USD,RIDGZZ7RXXX,CSDCZZ4CXXX,SSI-XXXX-1854,SSI-XXXX-9383,2025-06-20,active,1,confidential
+CP-088,Indigo Custody (synthetic),broker,EUR,INDIZZ3NXXX,CSDAZZ2AXXX,SSI-XXXX-4055,SSI-XXXX-4877,2026-08-20,active,1,confidential
+CP-089,Onyx Brokers (synthetic),fund_manager,USD,ONYXZZ3GXXX,CSDCZZ4CXXX,SSI-XXXX-9632,SSI-XXXX-5744,2026-07-04,active,6,confidential
+CP-090,Fjord Securities (synthetic),custodian,GBP,FJORZZ8IXXX,CSDCZZ4CXXX,SSI-XXXX-8827,SSI-XXXX-2758,2026-03-04,active,3,confidential
+CP-091,Willow Brokers (synthetic),custodian,USD,WILLZZ1EXXX,CSDBZZ3BXXX,SSI-XXXX-0971,SSI-XXXX-4543,2026-01-01,active,6,confidential
+CP-092,Ember Securities (synthetic),fund_manager,USD,EMBEZZ6PXXX,CSDAZZ2AXXX,SSI-XXXX-9460,SSI-XXXX-4402,2025-11-06,active,6,confidential
+CP-093,Northgate Asset Mgmt (synthetic),fund_manager,EUR,NORTZZ6QXXX,CSDCZZ4CXXX,SSI-XXXX-4558,SSI-XXXX-6046,2024-12-22,active,4,confidential
+CP-094,Pinnacle Custody (synthetic),broker,EUR,PINNZZ5CXXX,CSDCZZ4CXXX,SSI-XXXX-6516,SSI-XXXX-3568,2026-06-28,active,4,confidential
+CP-095,Garnet Investments (synthetic),custodian,USD,GARNZZ9PXXX,CSDBZZ3BXXX,SSI-XXXX-0793,SSI-XXXX-0752,2025-12-15,active,1,confidential
+CP-096,Umber Investments (synthetic),broker,USD,UMBEZZ6GXXX,CSDCZZ4CXXX,SSI-XXXX-2161,SSI-XXXX-4945,2026-04-23,active,2,confidential
+CP-097,Indigo Markets (synthetic),custodian,GBP,INDIZZ2BXXX,CSDBZZ3BXXX,SSI-XXXX-5005,SSI-XXXX-3836,2026-01-18,active,4,confidential
+CP-098,Umber Markets (synthetic),broker,GBP,UMBEZZ9HXXX,CSDCZZ4CXXX,SSI-XXXX-7291,SSI-XXXX-0152,2026-09-30,active,1,confidential
+CP-099,Willow Custody (synthetic),broker,INR,WILLZZ3MXXX,CSDAZZ2AXXX,SSI-XXXX-1678,SSI-XXXX-1690,2025-07-26,active,3,confidential
+CP-100,Ember Asset Mgmt (synthetic),custodian,GBP,EMBEZZ1QXXX,CSDCZZ4CXXX,SSI-XXXX-0138,SSI-XXXX-9999,2026-05-18,active,6,confidential
+CP-101,Fjord Investments (synthetic),broker,USD,FJORZZ6TXXX,CSDCZZ4CXXX,SSI-XXXX-7248,SSI-XXXX-3559,2026-02-25,active,1,confidential
+CP-102,Yarrow Markets (synthetic),broker,EUR,YARRZZ2HXXX,CSDBZZ3BXXX,SSI-XXXX-1380,SSI-XXXX-4065,2025-09-03,active,5,confidential
+CP-103,Tidewater Brokers (synthetic),custodian,GBP,TIDEZZ4GXXX,CSDCZZ4CXXX,SSI-XXXX-9943,SSI-XXXX-8348,2026-09-04,active,2,confidential
+CP-104,Xenon Asset Mgmt (synthetic),fund_manager,USD,XENOZZ3PXXX,CSDBZZ3BXXX,SSI-XXXX-1847,SSI-XXXX-3949,2026-08-07,active,4,confidential
+CP-105,Lumen Securities (synthetic),broker,GBP,LUMEZZ3BXXX,CSDAZZ2AXXX,SSI-XXXX-6520,SSI-XXXX-8300,2026-10-13,pending_change,3,confidential
+CP-106,Umber Asset Mgmt (synthetic),custodian,USD,UMBEZZ9EXXX,CSDBZZ3BXXX,SSI-XXXX-1369,SSI-XXXX-5077,2025-08-16,active,1,confidential
+CP-107,Quarry Partners (synthetic),broker,INR,QUARZZ1JXXX,CSDCZZ4CXXX,SSI-XXXX-7167,SSI-XXXX-3909,2026-04-25,active,1,confidential
+CP-108,Harbor Markets (synthetic),custodian,INR,HARBZZ4VXXX,CSDCZZ4CXXX,SSI-XXXX-2877,SSI-XXXX-1956,2026-06-05,active,1,confidential
+CP-109,Willow Securities (synthetic),broker,GBP,WILLZZ8ZXXX,CSDCZZ4CXXX,SSI-XXXX-4247,SSI-XXXX-2735,2026-04-17,active,3,confidential
+CP-110,Xenon Markets (synthetic),broker,GBP,XENOZZ8CXXX,CSDBZZ3BXXX,SSI-XXXX-9447,SSI-XXXX-1262,2026-09-01,active,4,confidential
+CP-111,Birch Capital (synthetic),fund_manager,USD,BIRCZZ2BXXX,CSDCZZ4CXXX,SSI-XXXX-6870,SSI-XXXX-3678,2025-06-05,active,3,confidential
+CP-112,Harbor Asset Mgmt (synthetic),broker,INR,HARBZZ5DXXX,CSDCZZ4CXXX,SSI-XXXX-0862,SSI-XXXX-2938,2025-11-08,active,2,confidential
+CP-113,Zephyr Capital (synthetic),fund_manager,INR,ZEPHZZ4KXXX,CSDAZZ2AXXX,SSI-XXXX-9061,SSI-XXXX-7483,2026-07-23,active,1,confidential
+CP-114,Lumen Partners (synthetic),broker,USD,LUMEZZ5SXXX,CSDBZZ3BXXX,SSI-XXXX-3201,SSI-XXXX-8954,2025-11-24,active,2,confidential
+CP-115,Ember Capital (synthetic),broker,INR,EMBEZZ0KXXX,CSDAZZ2AXXX,SSI-XXXX-6164,SSI-XXXX-5038,2026-09-07,active,1,confidential
+CP-116,Garnet Partners (synthetic),broker,USD,GARNZZ4CXXX,CSDAZZ2AXXX,SSI-XXXX-3792,SSI-XXXX-8515,2026-08-01,active,4,confidential
+CP-117,Onyx Markets (synthetic),fund_manager,EUR,ONYXZZ1SXXX,CSDCZZ4CXXX,SSI-XXXX-1020,SSI-XXXX-7126,2025-05-02,active,6,confidential
+CP-118,Juniper Brokers (synthetic),fund_manager,INR,JUNIZZ5OXXX,CSDBZZ3BXXX,SSI-XXXX-3827,SSI-XXXX-1223,2025-08-25,active,2,confidential
+CP-119,Ember Markets (synthetic),broker,USD,EMBEZZ1RXXX,CSDBZZ3BXXX,SSI-XXXX-3401,SSI-XXXX-7404,2026-04-16,active,3,confidential
+CP-120,Delta Markets (synthetic),custodian,USD,DELTZZ0GXXX,CSDBZZ3BXXX,SSI-XXXX-2430,SSI-XXXX-1494,2025-11-24,active,6,confidential
+CP-121,Harbor Custody (synthetic),broker,USD,HARBZZ2AXXX,CSDBZZ3BXXX,SSI-XXXX-7408,SSI-XXXX-9108,2026-08-12,active,6,confidential
+CP-122,Ridge Partners (synthetic),broker,USD,RIDGZZ0BXXX,CSDAZZ2AXXX,SSI-XXXX-2141,SSI-XXXX-3246,2026-06-19,active,4,confidential
+CP-123,Summit Brokers (synthetic),broker,INR,SUMMZZ7ZXXX,CSDAZZ2AXXX,SSI-XXXX-1506,SSI-XXXX-5432,2026-10-13,pending_change,1,confidential
+CP-124,Pinnacle Capital (synthetic),broker,USD,PINNZZ2IXXX,CSDBZZ3BXXX,SSI-XXXX-7307,SSI-XXXX-2435,2025-07-22,active,1,confidential
+CP-125,Tidewater Partners (synthetic),custodian,EUR,TIDEZZ0CXXX,CSDBZZ3BXXX,SSI-XXXX-6275,SSI-XXXX-2248,2025-05-09,active,4,confidential
+CP-126,Umber Capital (synthetic),fund_manager,INR,UMBEZZ5SXXX,CSDCZZ4CXXX,SSI-XXXX-5269,SSI-XXXX-6363,2025-09-29,active,3,confidential
+CP-127,Quarry Custody (synthetic),broker,GBP,QUARZZ3IXXX,CSDCZZ4CXXX,SSI-XXXX-0916,SSI-XXXX-3594,2026-02-05,active,5,confidential
+CP-128,Zephyr Asset Mgmt (synthetic),custodian,USD,ZEPHZZ5SXXX,CSDAZZ2AXXX,SSI-XXXX-5761,SSI-XXXX-9300,2026-04-07,active,5,confidential
+CP-129,Birch Markets (synthetic),custodian,USD,BIRCZZ0KXXX,CSDCZZ4CXXX,SSI-XXXX-3300,SSI-XXXX-2137,2025-01-23,active,3,confidential
+CP-130,Cedar Custody (synthetic),broker,GBP,CEDAZZ4KXXX,CSDAZZ2AXXX,SSI-XXXX-2580,SSI-XXXX-7157,2024-11-22,active,6,confidential
+CP-131,Meridian Brokers (synthetic),fund_manager,GBP,MERIZZ9MXXX,CSDCZZ4CXXX,SSI-XXXX-0530,SSI-XXXX-2983,2025-12-04,active,5,confidential
+CP-132,Pinnacle Securities (synthetic),fund_manager,USD,PINNZZ2UXXX,CSDAZZ2AXXX,SSI-XXXX-5500,SSI-XXXX-7317,2026-07-14,active,1,confidential
+CP-133,Zephyr Markets (synthetic),fund_manager,GBP,ZEPHZZ2NXXX,CSDBZZ3BXXX,SSI-XXXX-6204,SSI-XXXX-5754,2026-08-13,active,5,confidential
+CP-134,Meridian Markets (synthetic),custodian,INR,MERIZZ2OXXX,CSDAZZ2AXXX,SSI-XXXX-0547,SSI-XXXX-4831,2025-02-17,active,1,confidential
+CP-135,Kestrel Brokers (synthetic),fund_manager,INR,KESTZZ2XXXX,CSDAZZ2AXXX,SSI-XXXX-8962,SSI-XXXX-1525,2026-07-18,active,3,confidential
+CP-136,Tidewater Investments (synthetic),broker,GBP,TIDEZZ6FXXX,CSDAZZ2AXXX,SSI-XXXX-1659,SSI-XXXX-5424,2025-07-17,active,2,confidential
+CP-137,Delta Capital (synthetic),broker,USD,DELTZZ5AXXX,CSDBZZ3BXXX,SSI-XXXX-1435,SSI-XXXX-4825,2025-03-18,active,6,confidential
+CP-138,Alder Partners (synthetic),broker,USD,ALDEZZ1JXXX,CSDBZZ3BXXX,SSI-XXXX-7715,SSI-XXXX-8013,2025-12-07,active,6,confidential
+CP-139,Birch Brokers (synthetic),broker,USD,BIRCZZ0EXXX,CSDCZZ4CXXX,SSI-XXXX-1584,SSI-XXXX-1404,2026-01-05,active,6,confidential
+CP-140,Lumen Asset Mgmt (synthetic),broker,INR,LUMEZZ6QXXX,CSDBZZ3BXXX,SSI-XXXX-8773,SSI-XXXX-7779,2025-02-05,active,5,confidential
+CP-141,Harbor Investments (synthetic),fund_manager,USD,HARBZZ8SXXX,CSDCZZ4CXXX,SSI-XXXX-9363,SSI-XXXX-2415,2025-08-23,active,1,confidential
+CP-142,Northgate Markets (synthetic),fund_manager,INR,NORTZZ2TXXX,CSDBZZ3BXXX,SSI-XXXX-5238,SSI-XXXX-1097,2025-07-13,active,1,confidential
+CP-143,Ridge Custody (synthetic),fund_manager,INR,RIDGZZ9SXXX,CSDCZZ4CXXX,SSI-XXXX-6874,SSI-XXXX-1843,2025-04-17,active,4,confidential
+CP-144,Zephyr Brokers (synthetic),broker,INR,ZEPHZZ7SXXX,CSDCZZ4CXXX,SSI-XXXX-7750,SSI-XXXX-0613,2025-10-14,active,2,confidential
+CP-145,Alder Custody (synthetic),fund_manager,INR,ALDEZZ1HXXX,CSDAZZ2AXXX,SSI-XXXX-4923,SSI-XXXX-7259,2025-11-25,active,3,confidential
+CP-146,Tidewater Markets (synthetic),broker,USD,TIDEZZ7YXXX,CSDCZZ4CXXX,SSI-XXXX-6126,SSI-XXXX-0920,2026-02-27,active,5,confidential
+CP-147,Cedar Brokers (synthetic),fund_manager,GBP,CEDAZZ9AXXX,CSDAZZ2AXXX,SSI-XXXX-3158,SSI-XXXX-3288,2025-08-14,active,1,confidential
+CP-148,Onyx Capital (synthetic),fund_manager,INR,ONYXZZ8MXXX,CSDCZZ4CXXX,SSI-XXXX-2029,SSI-XXXX-0500,2026-03-12,active,2,confidential
+CP-149,Summit Custody (synthetic),custodian,USD,SUMMZZ4AXXX,CSDBZZ3BXXX,SSI-XXXX-0813,SSI-XXXX-2669,2026-01-10,active,5,confidential
+CP-150,Harbor Partners (synthetic),custodian,GBP,HARBZZ0PXXX,CSDAZZ2AXXX,SSI-XXXX-2837,SSI-XXXX-9849,2025-12-30,active,1,confidential

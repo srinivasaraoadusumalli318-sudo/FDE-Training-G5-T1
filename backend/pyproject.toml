@@ -57,6 +57,7 @@ ignore = ["B008"]  # FastAPI Depends() in defaults
 [tool.ruff.lint.per-file-ignores]
 "tests/**" = ["S101"]  # assert is fine in tests
 "evals/**" = ["S101"]
+"scripts/**" = ["S311"]  # seeded random is intended for synthetic data
 
 # ---------------------------------------------------------------- pytest
 [tool.pytest.ini_options]
